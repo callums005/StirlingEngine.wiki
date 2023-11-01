@@ -6,15 +6,18 @@ You May:
 * Use the source code commercially
 * Modify the code
 * Distribute the code
+
 There is no:
 * Warranty
 * Liability
+
 You **MUST**:
 * Adhere to the licence and copyright
 * State all changes made
 * Disclose source (credit this project)
 * Use the same licence
 
+```
                     GNU GENERAL PUBLIC LICENSE
                        Version 3, 29 June 2007
 
@@ -689,3 +692,4 @@ may consider it more useful to permit linking proprietary applications with
 the library.  If this is what you want to do, use the GNU Lesser General
 Public License instead of this License.  But first, please read
 <https://www.gnu.org/licenses/why-not-lgpl.html>.
+```
