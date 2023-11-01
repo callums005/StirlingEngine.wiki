@@ -2,5 +2,5 @@
 
 This project came around when working on a project for university, after creating a bare-bones game engine in C# with the SFML C# binding, I decided to rewrite the engine in C++ with the native SFML binding.
 
-## [Licencing](Licencing.md)
+## [Licencing](Licencing)
 Read the licencing agreement you must adhere to when using the engine for your projects.
