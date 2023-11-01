@@ -1,1 +1,1 @@
-&copy;2023 Stirling Engine
+&copy;2023 Stirling Engine [Source Code](https://github.com/callums005/StirlingEngine/)
